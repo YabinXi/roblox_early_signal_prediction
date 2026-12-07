@@ -398,5 +398,17 @@
     "errors": [],
     "duration_seconds": 431.6,
     "status": "ok"
+  },
+  {
+    "week": "2026-W50",
+    "date": "2026-12-07",
+    "n_games": 47,
+    "n_success": 46,
+    "n_errors": 1,
+    "errors": [
+      "Bad Business | FPS: Expecting value: line 1 column 1 (char 0)"
+    ],
+    "duration_seconds": 162.3,
+    "status": "ok"
   }
 ]
