@@ -2352,5 +2352,14 @@
       "Failed to resolve 27 place IDs"
     ],
     "duration_seconds": 51.8
+  },
+  {
+    "date": "2026-12-07",
+    "n_games": 46,
+    "n_errors": 1,
+    "errors": [
+      "Failed to resolve 28 place IDs"
+    ],
+    "duration_seconds": 63.9
   }
 ]
