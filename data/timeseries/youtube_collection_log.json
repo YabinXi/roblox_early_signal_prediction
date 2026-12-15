@@ -410,5 +410,15 @@
     ],
     "duration_seconds": 162.3,
     "status": "ok"
+  },
+  {
+    "week": "2026-W51",
+    "date": "2026-12-15",
+    "n_games": 47,
+    "n_success": 47,
+    "n_errors": 0,
+    "errors": [],
+    "duration_seconds": 213.7,
+    "status": "ok"
   }
 ]
